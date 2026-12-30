@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>body{margin:0}img{max-width:100%}</style>
+<title>Kunal Vaghela Portfolio</title>
+<meta name="claude:search" content="Personal portfolio website of Kunal Vaghela, a Flutter developer. Shows experience, projects, skills, education and contact details on one scrolling page.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Mono&display=swap">
+<style>
+/* layout: hero with phone frame, then stacked sections; timeline for work */
+:root{--bg:#f2f5fa;--card:#fff;--fg:#0e1a2b;--mut:#546278;--line:#d7deea;--ac:#0a5fd1;--on:#fff;--phone:#0e1a2b;--code:#e6eefc;--k:#6fd6ce;--s:#ffc978}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1220;--card:#121c2e;--fg:#e8eef8;--mut:#9aa8bf;--line:#243249;--ac:#63a8ff;--on:#08111f;--phone:#050a13;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0b1220;--card:#121c2e;--fg:#e8eef8;--mut:#9aa8bf;--line:#243249;--ac:#63a8ff;--on:#08111f;--phone:#050a13;color-scheme:dark}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font:16px/1.65 "IBM Plex Sans",system-ui,sans-serif}
+main{max-width:920px;margin:auto;padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px));padding-block:20px 48px}
+h1,h2,h3{font-family:Sora,system-ui,sans-serif;line-height:1.2;text-wrap:balance;margin:0}
+h1{font-size:clamp(2.3rem,8vw,4rem);font-weight:800;letter-spacing:-.03em}
+h2{font-size:1.5rem;margin-bottom:18px}h3{font-size:1.05rem}
+a{color:var(--ac)}:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+nav{display:flex;flex-wrap:wrap;gap:18px;font-size:.9rem}nav a{text-decoration:none;color:var(--mut)}
+section{padding-top:56px}
+.hero{display:grid;grid-template-columns:1fr 290px;gap:40px;align-items:center;padding-top:40px}
+.hero>*{min-width:0}
+.btn{display:inline-block;background:var(--ac);color:var(--on);border:1px solid var(--ac);border-radius:8px;padding:10px 18px;font:600 .95rem "IBM Plex Sans",sans-serif;text-decoration:none;cursor:pointer}
+.ghost{background:transparent;color:var(--ac)}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.phone{background:var(--phone);border:8px solid var(--phone);outline:1px solid var(--line);border-radius:38px;padding:14px 12px 24px;color:var(--code);font:13px/1.8 "IBM Plex Mono",monospace;min-height:420px}
+.notch{width:80px;height:6px;border-radius:9px;background:#2a3850;margin:0 auto 34px}
+.phone pre{margin:0;font:inherit;white-space:pre-wrap}.phone b{color:var(--k);font-weight:400}.phone i{color:var(--s);font-style:normal}
+.job{border-left:2px solid var(--line);padding:0 0 30px 22px;position:relative;margin-left:6px}
+.job:before{content:"";position:absolute;left:-7px;top:5px;width:12px;height:12px;border-radius:50%;background:var(--ac)}
+.when{font:.82rem "IBM Plex Mono",monospace;color:var(--mut)}
+ul{margin:8px 0 0;padding-left:18px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}
+.card p{margin:8px 0 0}
+dl{margin:0;display:grid;grid-template-columns:190px 1fr;border-top:1px solid var(--line)}
+dt,dd{margin:0;padding:10px 0;border-bottom:1px solid var(--line)}dt{font-weight:600}
+@media(max-width:680px){.hero,.grid{grid-template-columns:1fr}.phone{min-height:0;max-width:300px;width:100%;margin:auto;box-sizing:border-box}dl{grid-template-columns:1fr}dt{border:0;padding-bottom:0}dd{padding-top:2px}}
+</style>
+</head>
+<body>
+<main>
+<nav><a href="#work">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#about">Education</a><a href="#contact">Contact</a></nav>
+<header class="hero">
+<div>
+<h1>Kunal Vaghela</h1>
+<p style="font-size:1.15rem">Flutter developer in Ahmedabad with 3 years of experience building cross-platform apps for Android and iOS, including fintech, Web3 wallet and AI-powered features.</p>
+<div class="row"><a class="btn" href="#projects">See my projects</a><a class="btn ghost" href="#contact">Contact me</a></div>
+</div>
+<div class="phone" aria-label="Profile written as Dart code"><div class="notch"></div>
+<pre><b>const</b> developer = Developer(
+  name: <i>'Kunal'</i>,
+  builds: [
+    <i>'Android'</i>,
+    <i>'iOS'</i>,
+  ],
+  stack: [
+    <i>'Flutter'</i>,
+    <i>'Firebase'</i>,
+    <i>'REST APIs'</i>,
+  ],
+  state: [
+    <i>'BLoC'</i>,
+    <i>'GetX'</i>,
+  ],
+);</pre></div>
+</header>
+
+<section id="work"><h2>Experience</h2>
+<div class="job"><div class="when">July 2025 – Present</div><h3>Flutter Developer, Store Transform</h3><ul><li>Develop and maintain cross-platform apps with Flutter and Dart.</li><li>Integrate REST APIs and WordPress-based backends.</li><li>Work with backend developers on seamless API integration.</li></ul></div>
+<div class="job"><div class="when">October 2024 – June 2025</div><h3>Flutter Developer, Purplex Fintech</h3><ul><li>Integrated non-custodial wallets so users manage their own assets and keys.</li><li>Implemented address generation, private key encryption and token transfers.</li><li>Built and published apps, and contributed to some React Native modules.</li></ul></div>
+<div class="job"><div class="when">March 2024 – September 2024</div><h3>Flutter Developer, Stegowl Media Labs</h3><ul><li>Built apps with Flutter and converted native apps to Flutter.</li><li>Published to Google Play and the Apple App Store.</li></ul></div>
+<div class="job" style="padding-bottom:0"><div class="when">March 2023 – May 2023</div><h3>AI and ML Intern, Code Unnati</h3><ul><li>Built machine learning projects in Python with NumPy, Pandas and Keras.</li></ul></div>
+</section>
+
+<section id="projects"><h2>Projects</h2><div class="grid">
+<article class="card"><h3>MU Gruham</h3><div class="when">Freelance · Jun 2023 – Feb 2024</div><p>Social media app built with Flutter and Firebase, with media sharing and real-time chat. 500+ downloads on Google Play.</p></article>
+<article class="card"><h3>Flutter Art Generator</h3><div class="when">Mobile app</div><p>Chat, image generation and art generation using the OpenAI API.</p><p><a href="https://github.com/Kunal0127/flutter_art_generator">View code on GitHub</a></p></article>
+<article class="card"><h3>Eye Disease Classification</h3><div class="when">Python</div><p>Predicts cataracts from fundus images.</p></article>
+<article class="card"><h3>AR Study App</h3><div class="when">SSIP New India Vibrant Hackathon</div><p>Augmented reality app for students. Finalist among 1463 teams from Gujarat.</p></article>
+</div></section>
+
+<section id="skills"><h2>Skills</h2><dl>
+<dt>Mobile</dt><dd>Flutter, React Native, BLoC, GetX, REST APIs, Google Maps API</dd>
+<dt>Languages</dt><dd>Dart, JavaScript, Python, C/C++</dd>
+<dt>Firebase</dt><dd>Authentication, Firestore, Cloud Storage, Push Notifications</dd>
+<dt>AI</dt><dd>OpenAI API, Gemini API, local LLM deployment (Llama)</dd>
+<dt>Blockchain</dt><dd>Ethereum, BNB Chain, Polygon, Avalanche, Solana (basic), smart contracts, non-custodial wallets</dd>
+<dt>Web and backend</dt><dd>React.js, Django, MySQL, WordPress APIs</dd>
+<dt>Tools</dt><dd>Git, GitHub, GitLab, Android Studio, VS Code, Xcode</dd>
+</dl></section>
+
+<section id="about"><h2>Education</h2>
+<h3>B.E. Computer Engineering</h3><p>Hasmukh Goswami College of Engineering, Ahmedabad · 2019 – 2023 · CGPA 8.26</p>
+<p><b>Courses (Coursera):</b> Programming for Everybody (Python), Crash Course on Python</p></section>
+
+<section id="contact"><h2>Contact</h2>
+<p style="user-select:all;font-size:1.15rem;overflow-wrap:anywhere" id="mail">vkunal2720@gmail.com</p>
+<div class="row"><button class="btn" id="copy">Copy email</button><a class="btn ghost" href="https://www.linkedin.com/in/kunal-vaghela-2b571b169">LinkedIn</a><a class="btn ghost" href="https://github.com/kunal0127">GitHub</a></div>
+</section>
+</main>
+<script>
+const b=document.getElementById('copy'),m=document.getElementById('mail');
+b.onclick=()=>{const f=()=>{getSelection().selectAllChildren(m);b.textContent='Email selected'};try{navigator.clipboard.writeText(m.textContent).then(()=>b.textContent='Copied',f)}catch(e){f()}};
+</script>
+</body>
+</html>
